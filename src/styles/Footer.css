@@ -47,11 +47,20 @@
 }
 
 .social-icon {
-  font-size: 24px;
   cursor: pointer;
-  transition: transform 0.3s;
+  transition: all 0.3s;
+  color: #ccc;
 }
 
 .social-icon:hover {
   transform: scale(1.2);
+  color: #d32f2f;
+}
+
+.footer-bottom {
+  max-width: 1400px;
+  margin: 20px auto 0;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
 }

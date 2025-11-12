@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
+import { FiChevronLeft, FiChevronRight, FiSearch } from 'react-icons/fi';
 import '../styles/Home.css';
 
 const Home = () => {
@@ -41,11 +42,11 @@ const Home = () => {
       <div className="hero-slider" style={{ backgroundImage: `url(${slides[currentSlide].image})` }}>
         <div className="hero-overlay"></div>
         <button className="slider-btn prev" onClick={() => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)}>
-          ←
+          <FiChevronLeft size={32} />
         </button>
 
         <button className="slider-btn next" onClick={() => setCurrentSlide((prev) => (prev + 1) % slides.length)}>
-          →
+          <FiChevronRight size={32} />
         </button>
         <div className="slider-dots">
           {slides.map((_, idx) => (
@@ -60,7 +61,9 @@ const Home = () => {
 
       <div className="search-section">
         <input type="text" placeholder="Search products..." className="search-input" />
-        <button className="search-btn">🔍</button>
+        <button className="search-btn">
+          <FiSearch size={20} />
+        </button>
       </div>
 
       <div className="categories-section">
