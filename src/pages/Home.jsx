@@ -6,16 +6,19 @@ const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const slides = [
     {
-      title: "Explore the World of Innovation",
-      subtitle: "with Our Gadgets & Electronics"
+      title: "",
+      subtitle: "",
+      image: "/Hero1.png"
     },
     {
-      title: "Premium Quality Products",
-      subtitle: "at Affordable Prices"
+      title: "",
+      subtitle: "",
+      image: "/Hero2.jpg"
     },
     {
-      title: "Fast Delivery & Support",
-      subtitle: "Shop with Confidence"
+      title: "",
+      subtitle: "",
+      image: "/Hero1.png"
     }
   ];
 
@@ -35,15 +38,12 @@ const Home = () => {
 
   return (
     <div className="home">
-      <div className="hero-slider">
+      <div className="hero-slider" style={{ backgroundImage: `url(${slides[currentSlide].image})` }}>
+        <div className="hero-overlay"></div>
         <button className="slider-btn prev" onClick={() => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)}>
           ←
         </button>
-        <div className="hero-content">
-          <h1>{slides[currentSlide].title}</h1>
-          <p>{slides[currentSlide].subtitle}</p>
-          <Link to="/products" className="explore-btn">Explore</Link>
-        </div>
+
         <button className="slider-btn next" onClick={() => setCurrentSlide((prev) => (prev + 1) % slides.length)}>
           →
         </button>

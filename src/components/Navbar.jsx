@@ -10,7 +10,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo">
-          <span className="logo-icon">TR</span>
+          <img src="/TR.png" alt="TR Logo" className="logo-image" />
         </Link>
         <div className="navbar-links">
           <Link to="/">Home</Link>

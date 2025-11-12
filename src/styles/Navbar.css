@@ -32,6 +32,12 @@
   font-size: 18px;
 }
 
+.logo-image {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
 .navbar-links {
   display: flex;
   gap: 30px;

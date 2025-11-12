@@ -25,8 +25,71 @@ const productReducer = (state, action) => {
   }
 };
 
+const initialProducts = [
+  {
+    id: 1,
+    name: "Smart Refrigerator",
+    category: "Kitchen Appliances",
+    price: 1299.99,
+    rating: 4.5,
+    reviews: 128,
+    image: "https://cdn.pixabay.com/photo/2019/10/11/12/15/refrigerator-4541466_960_720.jpg",
+    description: "Modern smart refrigerator with touch screen and energy-efficient cooling system."
+  },
+  {
+    id: 2,
+    name: "Washing Machine",
+    category: "Laundry",
+    price: 799.99,
+    rating: 4.7,
+    reviews: 256,
+    image: "https://cdn.pixabay.com/photo/2017/09/21/19/06/washing-machine-2773556_960_720.jpg",
+    description: "Front-load washing machine with multiple wash cycles and energy-saving features."
+  },
+  {
+    id: 3,
+    name: "Coffee Maker Pro",
+    category: "Kitchen Appliances",
+    price: 249.99,
+    rating: 4.8,
+    reviews: 342,
+    image: "https://cdn.pixabay.com/photo/2016/11/29/12/54/cafe-1869656_960_720.jpg",
+    description: "Professional coffee maker with programmable settings and thermal carafe."
+  },
+  {
+    id: 4,
+    name: "Dishwasher",
+    category: "Kitchen Appliances",
+    price: 649.99,
+    rating: 4.6,
+    reviews: 189,
+    image: "https://cdn.pixabay.com/photo/2017/02/05/00/19/dishes-2038864_960_720.jpg",
+    description: "Quiet and efficient dishwasher with multiple wash programs and stainless steel interior."
+  },
+  {
+    id: 5,
+    name: "Microwave Oven",
+    category: "Kitchen Appliances",
+    price: 199.99,
+    rating: 4.4,
+    reviews: 421,
+    image: "https://cdn.pixabay.com/photo/2019/06/30/20/09/microwave-4308057_960_720.jpg",
+    description: "Powerful microwave with convection cooking and smart sensor technology."
+  },
+  {
+    id: 6,
+    name: "Dryer Machine",
+    category: "Laundry",
+    price: 699.99,
+    rating: 4.5,
+    reviews: 167,
+    image: "https://cdn.pixabay.com/photo/2020/03/10/13/36/washing-machine-4919633_960_720.jpg",
+    description: "Energy-efficient dryer with sensor drying and wrinkle prevention features."
+  }
+];
+
 export const ProductProvider = ({ children }) => {
-  const [state, dispatch] = useReducer(productReducer, { products: [] });
+  const [state, dispatch] = useReducer(productReducer, { products: initialProducts });
 
   return (
     <ProductContext.Provider value={{ state, dispatch }}>
