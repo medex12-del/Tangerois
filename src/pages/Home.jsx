@@ -31,10 +31,26 @@ const Home = () => {
   }, []);
 
   const categories = [
-    { name: "Electronics", count: 12 },
-    { name: "Accessories", count: 8 },
-    { name: "Gadgets", count: 15 },
-    { name: "Audio", count: 6 }
+    {
+      name: "Kitchen Appliances",
+      count: 12,
+      image: "https://picsum.photos/400/300?random=10"
+    },
+    {
+      name: "Laundry",
+      count: 8,
+      image: "https://picsum.photos/400/300?random=11"
+    },
+    {
+      name: "Home Appliances",
+      count: 15,
+      image: "https://picsum.photos/400/300?random=12"
+    },
+    {
+      name: "Small Appliances",
+      count: 6,
+      image: "https://picsum.photos/400/300?random=13"
+    }
   ];
 
   return (
@@ -76,7 +92,7 @@ const Home = () => {
         <div className="categories-grid">
           {categories.map((cat, idx) => (
             <Link to={`/products?category=${cat.name}`} key={idx} className="category-card">
-              <div className="category-image"></div>
+              <div className="category-image" style={{ backgroundImage: `url(${cat.image})` }}></div>
               <h3>{cat.name}</h3>
               <p>${cat.count * 10}</p>
             </Link>
