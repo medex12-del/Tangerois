@@ -1,3 +1,5 @@
+import { FaTwitter, FaInstagram, FaLinkedin, FaFacebook } from 'react-icons/fa';
+import { MdEmail } from 'react-icons/md';
 import '../styles/Footer.css';
 
 const Footer = () => {
@@ -5,32 +7,42 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section">
-          <h4>Use cases</h4>
+          <h4>Shop</h4>
           <ul>
-            <li>UI design</li>
-            <li>UX design</li>
+            <li>Kitchen Appliances</li>
+            <li>Laundry</li>
+            <li>Electronics</li>
+            <li>All Products</li>
           </ul>
         </div>
         <div className="footer-section">
-          <h4>Explore</h4>
+          <h4>Customer Service</h4>
           <ul>
-            <li>Design</li>
-            <li>Prototyping</li>
+            <li>Contact Us</li>
+            <li>Shipping Info</li>
+            <li>Returns</li>
+            <li>FAQ</li>
           </ul>
         </div>
         <div className="footer-section">
-          <h4>Resources</h4>
+          <h4>About</h4>
           <ul>
-            <li>Blog</li>
-            <li>Best practices</li>
+            <li>Our Story</li>
+            <li>Careers</li>
+            <li>Privacy Policy</li>
+            <li>Terms of Service</li>
           </ul>
         </div>
       </div>
       <div className="footer-social">
-        <span className="social-icon">𝕏</span>
-        <span className="social-icon">📷</span>
-        <span className="social-icon">📧</span>
-        <span className="social-icon">💼</span>
+        <FaTwitter className="social-icon" size={24} />
+        <FaInstagram className="social-icon" size={24} />
+        <FaFacebook className="social-icon" size={24} />
+        <FaLinkedin className="social-icon" size={24} />
+        <MdEmail className="social-icon" size={24} />
+      </div>
+      <div className="footer-bottom">
+        <p>&copy; 2024 TR Shop. All rights reserved.</p>
       </div>
     </footer>
   );

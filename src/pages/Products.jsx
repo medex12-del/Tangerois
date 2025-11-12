@@ -1,17 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useProducts } from '../context/ProductContext';
-import productsData from '../data/products.json';
+import { FiSearch } from 'react-icons/fi';
 import '../styles/Products.css';
 
 const Products = () => {
-  const { state, dispatch } = useProducts();
+  const { state } = useProducts();
   const [searchTerm, setSearchTerm] = useState('');
   const [sortBy, setSortBy] = useState('all');
-
-  useEffect(() => {
-    dispatch({ type: 'SET_PRODUCTS', payload: productsData });
-  }, [dispatch]);
 
   const filteredProducts = state.products
     .filter(p => p.name.toLowerCase().includes(searchTerm.toLowerCase()))
@@ -28,11 +24,11 @@ const Products = () => {
         <div className="search-bar">
           <input
             type="text"
-            placeholder="refined search text"
+            placeholder="Search products..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
-          <button>🔍</button>
+          <button><FiSearch size={20} /></button>
         </div>
       </div>
 

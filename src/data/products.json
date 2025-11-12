@@ -1,62 +1,62 @@
 [
   {
     "id": 1,
-    "name": "Wireless Headphones",
-    "category": "Electronics",
-    "price": 89,
+    "name": "Smart Refrigerator",
+    "category": "Kitchen Appliances",
+    "price": 1299.99,
     "rating": 4.5,
     "reviews": 128,
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
-    "description": "Premium wireless headphones with noise cancellation and 30-hour battery life."
+    "image": "https://picsum.photos/400/400?random=1",
+    "description": "Modern smart refrigerator with touch screen and energy-efficient cooling system."
   },
   {
     "id": 2,
-    "name": "Smart Watch",
-    "category": "Electronics",
-    "price": 199,
-    "rating": 4.8,
+    "name": "Washing Machine",
+    "category": "Laundry",
+    "price": 799.99,
+    "rating": 4.7,
     "reviews": 256,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
-    "description": "Advanced fitness tracking with heart rate monitor and GPS."
+    "image": "https://picsum.photos/400/400?random=2",
+    "description": "Front-load washing machine with multiple wash cycles and energy-saving features."
   },
   {
     "id": 3,
-    "name": "Laptop Stand",
-    "category": "Accessories",
-    "price": 45,
-    "rating": 4.3,
-    "reviews": 89,
-    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400",
-    "description": "Ergonomic aluminum stand for better posture and cooling."
+    "name": "Coffee Maker Pro",
+    "category": "Kitchen Appliances",
+    "price": 249.99,
+    "rating": 4.8,
+    "reviews": 342,
+    "image": "https://picsum.photos/400/400?random=3",
+    "description": "Professional coffee maker with programmable settings and thermal carafe."
   },
   {
     "id": 4,
-    "name": "Mechanical Keyboard",
-    "category": "Electronics",
-    "price": 129,
-    "rating": 4.7,
-    "reviews": 342,
-    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400",
-    "description": "RGB backlit mechanical keyboard with customizable switches."
+    "name": "Dishwasher",
+    "category": "Kitchen Appliances",
+    "price": 649.99,
+    "rating": 4.6,
+    "reviews": 189,
+    "image": "https://picsum.photos/400/400?random=4",
+    "description": "Quiet and efficient dishwasher with multiple wash programs and stainless steel interior."
   },
   {
     "id": 5,
-    "name": "USB-C Hub",
-    "category": "Accessories",
-    "price": 39,
-    "rating": 4.2,
-    "reviews": 167,
-    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=400",
-    "description": "7-in-1 hub with HDMI, USB 3.0, and SD card reader."
+    "name": "Microwave Oven",
+    "category": "Kitchen Appliances",
+    "price": 199.99,
+    "rating": 4.4,
+    "reviews": 421,
+    "image": "https://picsum.photos/400/400?random=5",
+    "description": "Powerful microwave with convection cooking and smart sensor technology."
   },
   {
     "id": 6,
-    "name": "Portable Charger",
-    "category": "Accessories",
-    "price": 35,
-    "rating": 4.6,
-    "reviews": 423,
-    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
-    "description": "20000mAh power bank with fast charging support."
+    "name": "Dryer Machine",
+    "category": "Laundry",
+    "price": 699.99,
+    "rating": 4.5,
+    "reviews": 167,
+    "image": "https://picsum.photos/400/400?random=6",
+    "description": "Energy-efficient dryer with sensor drying and wrinkle prevention features."
   }
 ]

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
+import { FiShoppingCart } from 'react-icons/fi';
 import '../styles/Navbar.css';
 
 const Navbar = () => {
@@ -18,7 +19,7 @@ const Navbar = () => {
           <Link to="/admin">Admin</Link>
         </div>
         <Link to="/cart" className="cart-icon">
-          🛒
+          <FiShoppingCart size={24} />
           {cartCount > 0 && <span className="cart-badge">{cartCount}</span>}
         </Link>
       </div>

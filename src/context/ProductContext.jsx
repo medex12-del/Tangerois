@@ -33,7 +33,7 @@ const initialProducts = [
     price: 1299.99,
     rating: 4.5,
     reviews: 128,
-    image: "https://cdn.pixabay.com/photo/2019/10/11/12/15/refrigerator-4541466_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=1",
     description: "Modern smart refrigerator with touch screen and energy-efficient cooling system."
   },
   {
@@ -43,7 +43,7 @@ const initialProducts = [
     price: 799.99,
     rating: 4.7,
     reviews: 256,
-    image: "https://cdn.pixabay.com/photo/2017/09/21/19/06/washing-machine-2773556_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=2",
     description: "Front-load washing machine with multiple wash cycles and energy-saving features."
   },
   {
@@ -53,7 +53,7 @@ const initialProducts = [
     price: 249.99,
     rating: 4.8,
     reviews: 342,
-    image: "https://cdn.pixabay.com/photo/2016/11/29/12/54/cafe-1869656_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=3",
     description: "Professional coffee maker with programmable settings and thermal carafe."
   },
   {
@@ -63,7 +63,7 @@ const initialProducts = [
     price: 649.99,
     rating: 4.6,
     reviews: 189,
-    image: "https://cdn.pixabay.com/photo/2017/02/05/00/19/dishes-2038864_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=4",
     description: "Quiet and efficient dishwasher with multiple wash programs and stainless steel interior."
   },
   {
@@ -73,7 +73,7 @@ const initialProducts = [
     price: 199.99,
     rating: 4.4,
     reviews: 421,
-    image: "https://cdn.pixabay.com/photo/2019/06/30/20/09/microwave-4308057_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=5",
     description: "Powerful microwave with convection cooking and smart sensor technology."
   },
   {
@@ -83,7 +83,7 @@ const initialProducts = [
     price: 699.99,
     rating: 4.5,
     reviews: 167,
-    image: "https://cdn.pixabay.com/photo/2020/03/10/13/36/washing-machine-4919633_960_720.jpg",
+    image: "https://picsum.photos/400/400?random=6",
     description: "Energy-efficient dryer with sensor drying and wrinkle prevention features."
   }
 ];
